@@ -1,5 +1,5 @@
 # WordPress Security Hardening Guide
-[![License](https://img.shields.io/github/license/dknauss/wp-security-hardening-guide)](LICENSE) [![CI](https://github.com/dknauss/wp-security-hardening-guide/actions/workflows/generate-docs.yml/badge.svg)](https://github.com/dknauss/wp-security-hardening-guide/actions/workflows/generate-docs.yml) [![Latest Release](https://img.shields.io/github/v/release/dknauss/wp-security-hardening-guide)](https://github.com/dknauss/wp-security-hardening-guide/releases) [![Security Policy](https://img.shields.io/badge/security-policy-4c1)](SECURITY.md) [![AI Authorship](https://img.shields.io/badge/AI%20authorship-disclosed-8a63d2.svg)](docs/ai-authorship.md)
+[![License](https://img.shields.io/github/license/dknauss/wp-security-hardening-guide)](LICENSE) [![CI](https://github.com/newlocalmedia/wp-security-hardening-guide/actions/workflows/generate-docs.yml/badge.svg)](https://github.com/newlocalmedia/wp-security-hardening-guide/actions/workflows/generate-docs.yml) [![Latest Release](https://img.shields.io/github/v/release/dknauss/wp-security-hardening-guide)](https://github.com/newlocalmedia/wp-security-hardening-guide/releases) [![Security Policy](https://img.shields.io/badge/security-policy-4c1)](SECURITY.md) [![AI Authorship](https://img.shields.io/badge/AI%20authorship-disclosed-8a63d2.svg)](docs/ai-authorship.md)
 
 
 **Enterprise Best Practices and Threat Mitigation for the Modern WordPress Ecosystem.**
@@ -14,7 +14,7 @@ This is an **advisory guide** — it answers **"what should I implement and why?
 
 It provides the threat landscape context, architectural rationale, and implementation guidance behind security decisions. The target reader is a security-aware developer, architect, or team lead deciding *which* hardening measures to adopt, understanding the tradeoffs, and mapping controls to real-world threats like the OWASP Top 10.
 
-This document is **not** a compliance checklist (use the [Security Benchmark](https://github.com/dknauss/wp-security-benchmark) for audit-ready controls with pass/fail criteria), **not** a step-by-step operations manual (use the [Operations Runbook](https://github.com/dknauss/wordpress-runbook-template) for procedures and code snippets), and **not** a writing reference (use the [Style Guide](https://github.com/dknauss/wp-security-style-guide)).
+This document is **not** a compliance checklist (use the [Security Benchmark](https://github.com/newlocalmedia/wp-security-benchmark) for audit-ready controls with pass/fail criteria), **not** a step-by-step operations manual (use the [Operations Runbook](https://github.com/newlocalmedia/wordpress-runbook-template) for procedures and code snippets), and **not** a writing reference (use the [Style Guide](https://github.com/newlocalmedia/wp-security-style-guide)).
 
 ---
 
@@ -49,9 +49,9 @@ This guide is one of four complementary documents covering WordPress security fr
 
 | Document | Purpose |
 |---|---|
-| **[WordPress Security Benchmark](https://github.com/dknauss/wp-security-benchmark)** | Audit checklist — "what to verify." Prescriptive, auditable hardening controls for compliance verification. |
-| **[WordPress Operations Runbook](https://github.com/dknauss/wordpress-runbook-template)** | Operational — "how to do it." Step-by-step procedures, code snippets, and incident response playbooks. |
-| **[WordPress Security Style Guide](https://github.com/dknauss/wp-security-style-guide)** | Editorial — "how to write about it." Terminology, voice, and formatting conventions for security communication. |
+| **[WordPress Security Benchmark](https://github.com/newlocalmedia/wp-security-benchmark)** | Audit checklist — "what to verify." Prescriptive, auditable hardening controls for compliance verification. |
+| **[WordPress Operations Runbook](https://github.com/newlocalmedia/wordpress-runbook-template)** | Operational — "how to do it." Step-by-step procedures, code snippets, and incident response playbooks. |
+| **[WordPress Security Style Guide](https://github.com/newlocalmedia/wp-security-style-guide)** | Editorial — "how to write about it." Terminology, voice, and formatting conventions for security communication. |
 
 ### Additional Resources
 
@@ -65,7 +65,7 @@ This guide is one of four complementary documents covering WordPress security fr
 
 To get the most out of this repository:
 1. Read the **[Full Security Guide](WordPress-Security-Hardening-Guide.md)**.
-2. Cross-reference your current configuration with the **[Security Benchmark](https://github.com/dknauss/wp-security-benchmark)**.
+2. Cross-reference your current configuration with the **[Security Benchmark](https://github.com/newlocalmedia/wp-security-benchmark)**.
 3. Review the **Executive Summary** in Section 2 for the latest threat landscape data from Verizon and IBM.
 
 ## Project Health
@@ -88,7 +88,7 @@ To get the most out of this repository:
 
 ## AI-Assisted Editorial Process
 
-This document and the three related documents in this series are revised with the assistance of frontier LLMs. Multiple models independently review all four documents for factual errors, outdated guidance, and cross-document misalignments, using WordPress technical documentation as primary authority for product facts and the Learn WordPress course [Writing in the WordPress voice](https://learn.wordpress.org/course/writing-in-the-wordpress-voice/) as primary authority for WordPress-specific voice and accessibility guidance. A human editor reviews, approves, or rejects every recommended change before it is applied. For the full methodology, see **[AI-Assisted Documentation Processes](https://github.com/dknauss/ai-assisted-docs)**. The machine-readable editorial agent skills and cross-document consistency rules are in the [skills directory](https://github.com/dknauss/ai-assisted-docs/tree/main/wp-docs-skills).
+This document and the three related documents in this series are revised with the assistance of frontier LLMs. Multiple models independently review all four documents for factual errors, outdated guidance, and cross-document misalignments, using WordPress technical documentation as primary authority for product facts and the Learn WordPress course [Writing in the WordPress voice](https://learn.wordpress.org/course/writing-in-the-wordpress-voice/) as primary authority for WordPress-specific voice and accessibility guidance. A human editor reviews, approves, or rejects every recommended change before it is applied. For the full methodology, see **[AI-Assisted Documentation Processes](https://github.com/newlocalmedia/ai-assisted-docs)**. The machine-readable editorial agent skills and cross-document consistency rules are in the [skills directory](https://github.com/newlocalmedia/ai-assisted-docs/tree/main/wp-docs-skills).
 
 ---
 

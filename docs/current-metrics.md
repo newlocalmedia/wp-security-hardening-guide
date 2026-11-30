@@ -42,7 +42,7 @@ Last verified: 2026-10-07
 
 ## Notes
 
-This document is advisory prose with no code blocks, WP-CLI commands, or customization placeholders. Operational commands belong in the companion [Operations Runbook](https://github.com/dknauss/wordpress-runbook-template). Audit commands belong in the companion [Security Benchmark](https://github.com/dknauss/wp-security-benchmark).
+This document is advisory prose with no code blocks, WP-CLI commands, or customization placeholders. Operational commands belong in the companion [Operations Runbook](https://github.com/newlocalmedia/wordpress-runbook-template). Audit commands belong in the companion [Security Benchmark](https://github.com/newlocalmedia/wp-security-benchmark).
 
 If code blocks or commands are added in future revisions, add verification commands to this table and update the counts.
 

@@ -8,10 +8,10 @@ This coordinated maintenance and release pass aligned the four companion reposit
 
 | Repository | Release | Notes |
 |---|---|---|
-| [`wp-security-benchmark`](https://github.com/dknauss/wp-security-benchmark) | [`v1.1.0`](https://github.com/dknauss/wp-security-benchmark/releases/tag/v1.1.0) | License normalization, explicit repo health files, metadata cleanup, regenerated PDF/DOCX/EPUB artifacts, and current-version framing updates. |
-| [`wp-security-hardening-guide`](https://github.com/dknauss/wp-security-hardening-guide) | [`v1.1.0`](https://github.com/dknauss/wp-security-hardening-guide/releases/tag/v1.1.0) | Current WordPress/W3Techs/Patchstack fact refresh, metrics cleanup, license normalization, repo hygiene baseline, and regenerated artifacts. |
-| [`wp-security-style-guide`](https://github.com/dknauss/wp-security-style-guide) | [`v1.1.0`](https://github.com/dknauss/wp-security-style-guide/releases/tag/v1.1.0) | License normalization, explicit repo health files, consistency updates, and regenerated artifacts. |
-| [`wordpress-runbook-template`](https://github.com/dknauss/wordpress-runbook-template) | [`v3.1.0`](https://github.com/dknauss/wordpress-runbook-template/releases/tag/v3.1.0) | License normalization, explicit repo health files, runbook framing cleanup, and regenerated artifacts. |
+| [`wp-security-benchmark`](https://github.com/newlocalmedia/wp-security-benchmark) | [`v1.1.0`](https://github.com/newlocalmedia/wp-security-benchmark/releases/tag/v1.1.0) | License normalization, explicit repo health files, metadata cleanup, regenerated PDF/DOCX/EPUB artifacts, and current-version framing updates. |
+| [`wp-security-hardening-guide`](https://github.com/newlocalmedia/wp-security-hardening-guide) | [`v1.1.0`](https://github.com/newlocalmedia/wp-security-hardening-guide/releases/tag/v1.1.0) | Current WordPress/W3Techs/Patchstack fact refresh, metrics cleanup, license normalization, repo hygiene baseline, and regenerated artifacts. |
+| [`wp-security-style-guide`](https://github.com/newlocalmedia/wp-security-style-guide) | [`v1.1.0`](https://github.com/newlocalmedia/wp-security-style-guide/releases/tag/v1.1.0) | License normalization, explicit repo health files, consistency updates, and regenerated artifacts. |
+| [`wordpress-runbook-template`](https://github.com/newlocalmedia/wordpress-runbook-template) | [`v3.1.0`](https://github.com/newlocalmedia/wordpress-runbook-template/releases/tag/v3.1.0) | License normalization, explicit repo health files, runbook framing cleanup, and regenerated artifacts. |
 
 ## Series-Wide Changes
 
