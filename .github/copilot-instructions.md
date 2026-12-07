@@ -14,8 +14,8 @@ Licensed CC BY-SA 4.0.
 
 ## Writing Conventions
 
-- The companion [WordPress Security Benchmark](https://github.com/dknauss/wp-security-benchmark) is the more comprehensive document. Anything covered here should also be in the Benchmark.
-- Terminology follows the [WP Security Style Guide](https://github.com/dknauss/wp-security-style-guide) glossary.
+- The companion [WordPress Security Benchmark](https://github.com/newlocalmedia/wp-security-benchmark) is the more comprehensive document. Anything covered here should also be in the Benchmark.
+- Terminology follows the [WP Security Style Guide](https://github.com/newlocalmedia/wp-security-style-guide) glossary.
 - "Dashboard" preferred over "admin panel" or "backend."
 - `wp-config.php` always in monospace backticks.
 - Acronyms spelled out on first use.

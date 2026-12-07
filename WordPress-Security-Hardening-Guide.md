@@ -128,7 +128,7 @@ The configuration of the underlying server and hosting environment is as importa
 
 The web server (Nginx or Apache) serves as the first line of defense. Organizations should follow prescriptive hardening benchmarks such as the CIS Benchmarks for web servers and WordPress.
 
-Each recommendation in this section corresponds to an auditable control in the [WordPress Security Benchmark](https://github.com/dknauss/wp-security-benchmark) §1.1 through §1.5, which provide step-by-step audit commands, remediation snippets, and default-value documentation.
+Each recommendation in this section corresponds to an auditable control in the [WordPress Security Benchmark](https://github.com/newlocalmedia/wp-security-benchmark) §1.1 through §1.5, which provide step-by-step audit commands, remediation snippets, and default-value documentation.
 
 -   **Enforce TLS 1.2+:** Disable legacy support for TLS 1.0 and 1.1. Only TLS 1.2 and 1.3 should be accepted to mitigate protocol-level attacks like BEAST and POODLE.
 
@@ -178,7 +178,7 @@ Each recommendation in this section corresponds to an auditable control in the [
 
 ### 6.4 File Permissions
 
-Restrict file permissions and ownership using a documented least-privilege model. File permissions are context-dependent; the [WordPress Security Style Guide](https://github.com/dknauss/wp-security-style-guide) §3.7 explains how to communicate environment-specific recommendations. The [WordPress Security Benchmark](https://github.com/dknauss/wp-security-benchmark) §6.1 provides the auditable control.
+Restrict file permissions and ownership using a documented least-privilege model. File permissions are context-dependent; the [WordPress Security Style Guide](https://github.com/newlocalmedia/wp-security-style-guide) §3.7 explains how to communicate environment-specific recommendations. The [WordPress Security Benchmark](https://github.com/newlocalmedia/wp-security-benchmark) §6.1 provides the auditable control.
 
 **Ownership model (choose and document per environment):**
 
@@ -231,7 +231,7 @@ Set the following security-related constants in `wp-config.php`:
 
 ### 7.3 Database Security
 
-For prescriptive audit and remediation procedures corresponding to each database recommendation below, see [WordPress Security Benchmark](https://github.com/dknauss/wp-security-benchmark) §3.1 through §3.4.
+For prescriptive audit and remediation procedures corresponding to each database recommendation below, see [WordPress Security Benchmark](https://github.com/newlocalmedia/wp-security-benchmark) §3.1 through §3.4.
 
 -   Database table prefixes are a low-value obscurity control. Use a non-default prefix only as optional defense-in-depth; prioritize patching, least privilege, and secure coding controls.
 
@@ -299,11 +299,11 @@ User authentication and session management represent the most critical—and mos
 
 -   Encourage all users, including contributors and subscribers, to enable 2FA.
 
-> For the operational procedure to install, configure, verify, and provide emergency recovery for the `two-factor` plugin via WP-CLI, see [WordPress Operations Runbook](https://github.com/dknauss/wordpress-runbook-template) §5.5.
+> For the operational procedure to install, configure, verify, and provide emergency recovery for the `two-factor` plugin via WP-CLI, see [WordPress Operations Runbook](https://github.com/newlocalmedia/wordpress-runbook-template) §5.5.
 
 ### 8.2 Privileged Action Gating
 
-Enterprise environments should implement action-gated reauthentication for high-risk operations. (Also known as "sudo mode." See the [WordPress Security Style Guide](https://github.com/dknauss/wp-security-style-guide) Glossary for the formal definition and usage guidance.) This requires users—even those already logged in with administrative privileges—to reconfirm their identity before performing sensitive tasks.
+Enterprise environments should implement action-gated reauthentication for high-risk operations. (Also known as "sudo mode." See the [WordPress Security Style Guide](https://github.com/newlocalmedia/wp-security-style-guide) Glossary for the formal definition and usage guidance.) This requires users—even those already logged in with administrative privileges—to reconfirm their identity before performing sensitive tasks.
 
 Recommended gated actions include:
 -   Installing, activating, or deleting plugins and themes.
@@ -413,7 +413,7 @@ For WordPress, a comprehensive SBOM should include:
 
 Maintaining an SBOM allows for rapid impact assessment when a new vulnerability is disclosed in a common component or library.
 
-> The [WordPress Security Benchmark](https://github.com/dknauss/wp-security-benchmark) §8.4 provides an auditable control for SBOM maintenance, including tooling recommendations and CI/CD integration guidance.
+> The [WordPress Security Benchmark](https://github.com/newlocalmedia/wp-security-benchmark) §8.4 provides an auditable control for SBOM maintenance, including tooling recommendations and CI/CD integration guidance.
 
 ### 11.2 Plugin and Theme Management
 
@@ -485,7 +485,7 @@ Every enterprise WordPress deployment should have a documented incident response
 
 6.  **Lessons Learned:** Conduct a post-incident review within 72 hours. Document root cause, timeline, impact, and remediation steps. Update security policies, monitoring rules, and response playbooks based on findings.
 
-> For hands-on-keyboard procedures implementing each phase of this lifecycle — containment commands, forensic artifact capture, malware scanning, credential reset, and recovery validation — see [WordPress Operations Runbook](https://github.com/dknauss/wordpress-runbook-template) §10.3 and §10.4.
+> For hands-on-keyboard procedures implementing each phase of this lifecycle — containment commands, forensic artifact capture, malware scanning, credential reset, and recovery validation — see [WordPress Operations Runbook](https://github.com/newlocalmedia/wordpress-runbook-template) §10.3 and §10.4.
 
 ### 12.4 Building a Security-First Culture
 
@@ -619,9 +619,9 @@ Use this matrix to keep this guide aligned with the Benchmark and Operations Run
 
 ## Related Documents
 
--   **[WordPress Security Benchmark](https://github.com/dknauss/wp-security-benchmark)** — Prescriptive, auditable hardening controls for the full WordPress stack (web server, PHP, database, application, file system). Use for compliance verification and configuration audits.
--   **[WordPress Security Style Guide](https://github.com/dknauss/wp-security-style-guide)** — Principles, terminology, and formatting conventions for writing about WordPress security. Use when producing vulnerability disclosures, customer communications, or documentation.
--   **[WordPress Operations Runbook](https://github.com/dknauss/wordpress-runbook-template)** — Operational procedures template for WordPress sysadmins and SREs, covering deployment, maintenance, backup, incident response, and disaster recovery.
+-   **[WordPress Security Benchmark](https://github.com/newlocalmedia/wp-security-benchmark)** — Prescriptive, auditable hardening controls for the full WordPress stack (web server, PHP, database, application, file system). Use for compliance verification and configuration audits.
+-   **[WordPress Security Style Guide](https://github.com/newlocalmedia/wp-security-style-guide)** — Principles, terminology, and formatting conventions for writing about WordPress security. Use when producing vulnerability disclosures, customer communications, or documentation.
+-   **[WordPress Operations Runbook](https://github.com/newlocalmedia/wordpress-runbook-template)** — Operational procedures template for WordPress sysadmins and SREs, covering deployment, maintenance, backup, incident response, and disaster recovery.
 -   **WordPress Security White Paper (WordPress.org, September 2025)** — The official upstream document describing WordPress core security architecture, maintained at [wordpress.org/about/security/](https://wordpress.org/about/security/) ([source repository](https://github.com/WordPress/Security-White-Paper)).
 
 ## License and Attribution
