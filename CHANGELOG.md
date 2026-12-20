@@ -4,6 +4,9 @@ All notable changes to the WordPress Security Hardening Guide.
 
 ## Unreleased
 
+### Changed
+- Reviewed for WordPress 7.2: scope statement, release dates (§3.2), CSP note (§6.1), PHP guidance (§6.3), and Abilities API boundaries (§14.3). Recorded in `ai-assisted-docs/reviews/wordpress-7.2-delta-review-2026-12-18.md`.
+
 ### Added
 - §8.5: administrator accounts don't publish (Benchmark §5.2), and public author identities are kept separate from logins and email addresses (Benchmark §5.9). §7.2 notes that closing enumeration routes does not change the names WordPress publishes.
 
