@@ -5,6 +5,7 @@ All notable changes to the WordPress Security Hardening Guide.
 ## Unreleased
 
 ### Changed
+- Regenerated the PDF, DOCX, and EPUB files with the WordPress 7.2 changes (Generate Docs run 50656586558).
 - Reviewed for WordPress 7.2: scope statement, release dates (§3.2), CSP note (§6.1), PHP guidance (§6.3), and Abilities API boundaries (§14.3). Recorded in `ai-assisted-docs/reviews/wordpress-7.2-delta-review-2026-12-18.md`.
 
 ### Added
