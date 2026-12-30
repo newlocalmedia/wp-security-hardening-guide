@@ -471,19 +471,19 @@ Technical controls alone are insufficient. The human element accounts for the ma
 
 ### 12.3 Incident Response
 
-Every enterprise WordPress deployment should have a documented incident response plan. A structured approach reduces recovery time and limits damage. Follow an established framework such as [NIST SP 800-61r3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) (Section 3 provides the core incident handling lifecycle):
+Every enterprise WordPress deployment should have a documented incident response plan. A structured approach reduces recovery time and limits damage. The current NIST guidance, [SP 800-61r3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) (April 2025), organizes incident response around the six Functions of the NIST Cybersecurity Framework 2.0: Govern, Identify, Protect, Detect, Respond, and Recover. It replaced the phase-based life cycle in Revision 2, and Table 1 in Section 2.1 maps those phases to the Functions. Many teams still plan by phase, and NIST leaves the choice of model to the organization. The six phases below are a common version:
 
 1.  **Preparation:** Maintain response playbooks, define roles and communication channels, and verify that logging and monitoring are operational.
 
-2.  **Identification:** Detect incidents through WAF alerts, integrity monitoring, audit logs, user reports, or external vulnerability disclosures. Determine the scope: which sites, users, and data are affected.
+2.  **Identification:** Detect incidents through WAF alerts, integrity monitoring, audit logs, user reports, or external vulnerability disclosures. Determine the scope: which sites, users, and data are affected. Do not rely on the compromised site to describe itself. Malicious code can hide accounts from the Dashboard and from WP-CLI, so read the database and file system directly.
 
-3.  **Containment:** Isolate the affected site or server. Revoke compromised credentials. Enable maintenance mode. Preserve forensic evidence (logs, modified files, database snapshots) before making changes.
+3.  **Containment:** Isolate the affected site or server at the web server, firewall, or edge. WordPress maintenance mode is not containment: it does not stop malicious PHP files that are requested directly. Preserve forensic evidence (logs, files, and database snapshots) before making other changes, and store it off the affected server. Revoke compromised credentials.
 
 4.  **Eradication:** Remove malicious code, close the attack vector (patch the vulnerability, remove the compromised plugin), and verify file integrity against known-good checksums or version control.
 
-5.  **Recovery:** Restore from a verified clean backup if necessary. Redeploy from version-controlled source code. Force password resets for all affected accounts. Re-enable the site and monitor closely for recurrence.
+5.  **Recovery:** Restore a backup verified to predate the compromise, or rebuild from trusted and version-controlled sources if none can be verified. Reset passwords for all affected accounts, revoke their application passwords and sessions, and replace the WordPress keys and salts. Re-enable the site and monitor closely for recurrence.
 
-6.  **Lessons Learned:** Conduct a post-incident review within 72 hours. Document root cause, timeline, impact, and remediation steps. Update security policies, monitoring rules, and response playbooks based on findings.
+6.  **Lessons Learned:** Complete a post-incident review within 24 hours of resolution, and share urgent lessons as soon as they are known. Document root cause, timeline, impact, and remediation steps. Update security policies, monitoring rules, and response playbooks based on findings.
 
 > For hands-on-keyboard procedures implementing each phase of this lifecycle — containment commands, forensic artifact capture, malware scanning, credential reset, and recovery validation — see [WordPress Operations Runbook](https://github.com/newlocalmedia/wordpress-runbook-template) §10.3 and §10.4.
 
