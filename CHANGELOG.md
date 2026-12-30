@@ -4,18 +4,21 @@ All notable changes to the WordPress Security Hardening Guide.
 
 ## Unreleased
 
-### Changed
-- Regenerated the PDF, DOCX, and EPUB files with the WordPress 7.2 and incident response changes (Generate Docs run 52726173951).
-- Reviewed for WordPress 7.2: scope statement, release dates (§3.2), CSP note (§6.1), PHP guidance (§6.3), and Abilities API boundaries (§14.3). Recorded in `ai-assisted-docs/reviews/wordpress-7.2-delta-review-2026-12-18.md`.
+## 1.2.0 — 2026-12-30
 
 ### Added
 - §8.5: administrator accounts don't publish (Benchmark §5.2), and public author identities are kept separate from logins and email addresses (Benchmark §5.9). §7.2 notes that closing enumeration routes does not change the names WordPress publishes.
 
+### Changed
+- Rebuilt the PDF, DOCX, and EPUB files from the current Markdown. Repository links point to the newlocalmedia organization, and the PDF visual baselines were refreshed for the first time since March 2026.
+- Scope now covers WordPress 7.1 and 7.2. Reviewed for 7.2: scope statement, release dates (§3.2), CSP note (§6.1), PHP guidance (§6.3), and Abilities API boundaries (§14.3). Recorded in `ai-assisted-docs/reviews/wordpress-7.2-delta-review-2026-12-18.md`.
+- §14: Abilities API guidance covers the 7.1 `public` exposure flag and execution lifecycle filters.
+- §3.3 cites the 7.1.1 and 7.1.3 security releases; CSP guidance notes the 7.1 `worker-src` requirement.
+- `CONTRIBUTING.md` describes the current manual build and release flow. `CLAUDE.md` uses portable command names.
+
 ### Fixed
 - §12.3: corrected the NIST reference. SP 800-61r3 is organized around the CSF 2.0 Functions, not the phases listed here. Maintenance mode is no longer described as containment, evidence is stored off the server, and recovery covers application passwords, sessions, and salts. The review deadline now matches Runbook §10.6 (24 hours).
 - §14: corrected the description of the Abilities API lifecycle filters after verification against WordPress 7.1.3 core (`wp_pre_execute_ability` does not bypass the permission check on the REST run endpoint).
-
-### Fixed
 - Corrected findings from the 2026-10-07 documentation review and verification round. Recorded in `ai-assisted-docs/reviews/rounds/2026-10-07/`.
 - §3.3 and §5: replaced the promise of security backports to WordPress 3.7 with the current courtesy-backport policy.
 - Application passwords are described as revocable but not permission-scoped.
@@ -25,15 +28,6 @@ All notable changes to the WordPress Security Hardening Guide.
 - §13: distinguished certification, attestation, validation, and authorization.
 - §6.3: `open_basedir` identified as a Level 2 control.
 - Reworded two threat-landscape claims to what the cited sources support.
-
-### Changed
-- Regenerated the PDF, DOCX and EPUB files after the move to the newlocalmedia organization, so their repository links point to newlocalmedia (Generate Docs run 47882242877).
-- Regenerated the PDF, DOCX and EPUB files from the current Markdown, so they include the §8.5 and §7.2 changes.
-- Regenerated the PDF, DOCX, and EPUB files from the corrected Markdown and refreshed the PDF visual baselines, which had not been updated since March 2026.
-- Scope now covers WordPress 7.1 (current 7.1.3) and notes that 7.2 (scheduled December 8, 2026) is not covered.
-- §14: Abilities API guidance covers the 7.1 `public` exposure flag and execution lifecycle filters.
-- §3.3 cites the 7.1.1 and 7.1.3 security releases; CSP guidance notes the 7.1 `worker-src` requirement.
-- `CONTRIBUTING.md` describes the current manual build and release flow. `CLAUDE.md` uses portable command names.
 
 ## 1.1.1 — 2026-06-17
 

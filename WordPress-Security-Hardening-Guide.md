@@ -2,8 +2,8 @@
 title: "WordPress Security Architecture and Hardening Guide"
 subtitle: "Enterprise Best Practices and Threat Mitigation"
 editor: "Dan Knauss"
-date: "June 17, 2026"
-version: "1.1.1"
+date: "December 30, 2026"
+version: "1.2.0"
 ---
 
 ## 1. Overview
